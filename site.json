@@ -1,0 +1,12 @@
+{
+  "title": "AI op de Jobmarkt",
+  "description": "Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.",
+  "author": "Hendrik",
+  "language": "nl",
+  "base_url": "https://hendrikn-hue.github.io/ai-op-de-jobmarkt/",
+  "cover": "assets/cover.jpg",
+  "category": "News",
+  "keep_episodes": 20,
+  "audio_bitrate": "40k",
+  "audio_samplerate": 22050
+}

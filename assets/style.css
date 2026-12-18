@@ -1,0 +1,294 @@
+:root {
+  --groen: #A9CDBD;
+  --inkt: #2F2373;
+  --papier: #F2F8F3;
+  --stempel: #B01F3A;
+  --lila: #CFC9F2;
+  --stip: #8D83CC;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--groen);
+  color: var(--inkt);
+  font-family: 'Schibsted Grotesk', system-ui, sans-serif;
+}
+
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: default; }
+a { color: var(--inkt); }
+a:hover { color: var(--stempel); }
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 4px solid var(--stempel);
+  outline-offset: -4px;
+}
+
+.page {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 40px clamp(16px, 4vw, 56px) 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Kop */
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 48px;
+}
+.top h1 {
+  margin: 0;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+.top p {
+  margin: 0;
+  flex: 0 1 460px;
+  text-wrap: balance;
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+/* Kaart met afgeknipte hoek */
+.card {
+  background: var(--papier);
+  clip-path: polygon(0 0, calc(100% - 56px) 0, 100% 56px, 100% 100%, 0 100%);
+  padding-bottom: 2px;
+}
+.row-title {
+  margin: 0;
+  padding: 28px 20px 18px;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+.row-title--first { padding: 20px 72px 18px 20px; }
+
+/* Weekrij: vijf tegels, maandag tot vrijdag */
+.week {
+  display: flex;
+  border-top: 2px solid var(--inkt);
+  margin-left: -2px;
+}
+.week--big { border-bottom: 2px solid var(--inkt); }
+.tile {
+  flex: 1 1 0;
+  min-width: 0;
+  border: 0;
+  border-left: 2px solid var(--inkt);
+  padding: 16px 16px 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--papier);
+  color: var(--inkt);
+}
+.week--big .tile { min-height: 330px; }
+.week--small .tile { min-height: 210px; }
+.tile:not(:disabled):hover { background: #E3EFE6; }
+.tile[aria-pressed="true"] { background: var(--inkt); color: #fff; }
+.tile__day { font-size: 18px; font-weight: 600; }
+.tile__day .kort { display: none; }
+.tile__num {
+  font-family: Doto, ui-monospace, monospace;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--stempel);
+}
+.week--big .tile__num { font-size: 104px; }
+.week--small .tile__num { font-size: 60px; }
+.tile[aria-pressed="true"] .tile__num { color: #fff; }
+.tile__title {
+  margin-top: auto;
+  font-weight: 700;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+.week--big .tile__title { font-size: 21px; }
+.week--small .tile__title { font-size: 18px; }
+.tile:disabled { color: #6E6A8F; }
+.tile:disabled .tile__num { color: #C9D6CD; }
+.tile:disabled .tile__title { font-weight: 600; font-size: 16px; }
+
+/* Speler */
+.player {
+  background: var(--inkt);
+  color: #fff;
+  padding: clamp(22px, 3.4vw, 44px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 56px;
+}
+.player__main {
+  flex: 1 1 340px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.player__date { margin: 0; font-size: 18px; }
+.player__title {
+  margin: 0;
+  font-size: clamp(30px, 3.6vw, 46px);
+  line-height: 1.06;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.player__controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.play {
+  background: var(--papier);
+  color: var(--inkt);
+  border: 0;
+  border-radius: 4px;
+  padding: 17px 28px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.play:disabled { opacity: 0.6; }
+.play .icon-pause { display: none; }
+.play.is-playing .icon-play { display: none; }
+.play.is-playing .icon-pause { display: inline; }
+.speed {
+  background: transparent;
+  color: #fff;
+  border: 2px solid var(--lila);
+  border-radius: 4px;
+  min-width: 64px;
+  min-height: 56px;
+  padding: 0 14px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.speed:hover { background: rgba(255,255,255,0.08); }
+
+/* Voortgang als stippellijn; een onzichtbare schuifregelaar erboven om te spoelen */
+.progress { position: relative; height: 28px; }
+.progress__dots {
+  position: absolute;
+  left: 0; right: 0; top: 9px;
+  height: 10px;
+  background: radial-gradient(circle, var(--stip) 3px, rgba(0,0,0,0) 3.6px) 0 0 / 14px 10px;
+  pointer-events: none;
+}
+.progress__fill {
+  height: 10px;
+  width: 0%;
+  background: radial-gradient(circle, #fff 3.6px, rgba(0,0,0,0) 4.2px) 0 0 / 14px 10px;
+}
+.progress input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 28px;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.progress input:focus-visible + .progress__dots { outline: 3px solid var(--lila); outline-offset: 6px; }
+.player__time { margin: -8px 0 0; font-size: 16px; color: var(--lila); font-variant-numeric: tabular-nums; }
+.player__time a { color: var(--lila); }
+.player__time a:hover { color: #fff; }
+
+.stories {
+  flex: 1.5 1 420px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.stories li { display: flex; flex-direction: column; gap: 3px; }
+.stories .t { font-size: 20px; line-height: 1.3; font-weight: 600; }
+.stories .src { font-size: 16px; line-height: 1.4; color: var(--lila); }
+
+/* Oudere afleveringen */
+.older {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 2px solid var(--inkt);
+}
+.older li { border-bottom: 2px solid var(--inkt); }
+.older button {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 14px 20px;
+  min-height: 56px;
+  display: flex;
+  gap: 8px 24px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+.older button:hover { background: #E3EFE6; }
+.older button[aria-pressed="true"] { background: var(--inkt); color: #fff; }
+.older .d { font-weight: 600; min-width: 190px; }
+.older .t { font-weight: 700; font-size: 18px; }
+
+/* Voet */
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 48px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.foot p { margin: 0; flex: 0 1 620px; }
+.foot__links { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; flex: 0 1 auto !important; }
+.linklike {
+  background: none;
+  border: 0;
+  padding: 10px 0;
+  font-weight: 700;
+  text-decoration: underline;
+  text-align: left;
+}
+.linklike:hover { color: var(--stempel); }
+#copy-status { font-size: 15px; min-height: 1.5em; }
+
+/* Gsm: tegels worden een compacte rij van vijf */
+@media (max-width: 760px) {
+  .page { padding-top: 28px; gap: 24px; }
+  .top p { font-size: 17px; }
+  .card { clip-path: polygon(0 0, calc(100% - 32px) 0, 100% 32px, 100% 100%, 0 100%); }
+  .row-title { padding: 22px 16px 14px; font-size: 21px; }
+  .row-title--first { padding: 16px 48px 14px 16px; }
+  .week--big .tile, .week--small .tile { min-height: 0; padding: 10px 4px 12px; align-items: center; text-align: center; gap: 6px; }
+  .tile__day .lang { display: none; }
+  .tile__day .kort { display: inline; }
+  .tile__day { font-size: 15px; }
+  .week--big .tile__num { font-size: 44px; }
+  .week--small .tile__num { font-size: 34px; }
+  .tile__title { display: none; }
+  .player { gap: 28px; }
+  .player__main, .stories { flex-basis: 100%; }
+  .stories .t { font-size: 18px; }
+  .stories .src { font-size: 15px; }
+  .older .d { min-width: 0; width: 100%; font-size: 15px; }
+  .foot { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; }
+}

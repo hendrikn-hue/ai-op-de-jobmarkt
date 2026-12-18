@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI op de Jobmarkt</title>
+    <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/</link>
+    <atom:link href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</description>
+    <language>nl</language>
+    <lastBuildDate>Fri, 18 Dec 2026 18:50:34 +0000</lastBuildDate>
+    <itunes:author>Hendrik</itunes:author>
+    <itunes:summary>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</itunes:summary>
+    <itunes:image href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg"/>
+    <image>
+      <url>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg</url>
+      <title>AI op de Jobmarkt</title>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/</link>
+    </image>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>SAP neemt het Gentse TechWolf over</title>
+      <description><![CDATA[<p>vrijdag 18 december 2026</p><ul><li>SAP koopt TechWolf voor zijn HR-software SuccessFactors (Recruitmenttech.nl)</li>
+<li>Washington start een hub over AI en werk, met LinkedIn, Indeed en Randstad (Staffing Industry Analysts)</li>
+<li>Kello haalt 3,71 miljoen dollar op voor een zoekmachine voor mensen (TechRSeries)</li>
+<li>38 procent van de Amerikaanse professionals zoekt begin 2027 een nieuwe job (Staffing Industry Analysts)</li>
+<li>Colorado: wat de AI-wet vanaf 1 januari van werkgevers vraagt (PYMNTS)</li></ul>]]></description>
+      <itunes:summary>SAP koopt TechWolf voor zijn HR-software SuccessFactors (Recruitmenttech.nl) · Washington start een hub over AI en werk, met LinkedIn, Indeed en Randstad (Staffing Industry Analysts) · Kello haalt 3,71 miljoen dollar op voor een zoekmachine voor mensen (TechRSeries) · 38 procent van de Amerikaanse professionals zoekt begin 2027 een nieuwe job (Staffing Industry Analysts) · Colorado: wat de AI-wet vanaf 1 januari van werkgevers vraagt (PYMNTS)</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-18</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-18</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-18.mp3" length="2071484" type="audio/mpeg"/>
+      <itunes:duration>00:06:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
