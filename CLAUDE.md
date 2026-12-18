@@ -17,6 +17,8 @@ Er is geen build-stap en geen framework. GitHub Pages serveert de bestanden op `
 | `feed.xml` | RSS-feed voor podcastapps (Apple Podcasts, Pocket Casts, Overcast…). Wordt door het script geschreven. |
 | `site.json` | Instellingen: titel, beschrijving, adres van de site, hoeveel afleveringen online blijven, bitrate. |
 | `scripts/add_episode.py` | Voegt een aflevering toe, verkleint de mp3, ruimt oude afleveringen op en bouwt de feed opnieuw. |
+| `scripts/make_audio.sh` | Zet het script van een aflevering om in audio met de Vlaamse stem Dena (edge-tts), met piper als terugvalstem. |
+| `TAAK.md` | De volledige instructies voor de geplande taak die elke werkdag een aflevering maakt en publiceert. |
 | `assets/cover.jpg` | Hoes van 1400×1400 voor de feed en podcastapps. |
 | `.nojekyll` | Zorgt dat GitHub Pages de bestanden ongewijzigd serveert. |
 
@@ -71,6 +73,10 @@ Nodig: `python3`, `ffmpeg` en `ffprobe`.
    GitHub Pages zet de nieuwe versie binnen een paar minuten online.
 
 Alleen de feed opnieuw bouwen (bijvoorbeeld na een wijziging in `site.json`): `python3 scripts/add_episode.py --rebuild`.
+
+## De geplande taak
+
+Een geplande taak maakt elke werkdag de aflevering en zet ze op `main`, volgens `TAAK.md`. Rond 8 uur 's ochtends (Brusselse tijd); van 24 december 2026 tot en met 3 januari 2027 rond 11 uur. Wie de werkwijze wil wijzigen, past `TAAK.md` aan.
 
 ## Afspraken
 
