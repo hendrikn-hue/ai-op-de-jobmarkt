@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI op de Jobmarkt</title>
+<meta name="description" content="Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten.">
+<meta name="theme-color" content="#A9CDBD">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/cover-180.png">
+<link rel="alternate" type="application/rss+xml" title="AI op de Jobmarkt" href="feed.xml">
+<meta property="og:title" content="AI op de Jobmarkt">
+<meta property="og:description" content="Elke werkdag het nieuws over AI op jobsites en in rekrutering.">
+<meta property="og:image" content="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@900&family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <h1>AI op de Jobmarkt</h1>
+    <p>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten.</p>
+  </header>
+
+  <main class="card">
+    <h2 class="row-title row-title--first">Deze week</h2>
+    <section class="week week--big" id="week-this" aria-label="Deze week"></section>
+
+    <section class="player" aria-label="Gekozen aflevering">
+      <div class="player__main">
+        <p class="player__date" id="cur-date">&nbsp;</p>
+        <h3 class="player__title" id="cur-title">Afleveringen laden…</h3>
+        <div class="player__controls">
+          <button type="button" class="play" id="play" disabled>
+            <svg class="icon-play" width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1 L19 11 L2 21 Z" fill="currentColor"/></svg>
+            <svg class="icon-pause" width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1h6v20H2zM12 1h6v20h-6z" fill="currentColor"/></svg>
+            <span id="play-label">Beluister</span>
+          </button>
+          <button type="button" class="speed" id="speed" aria-label="Afspeelsnelheid">1×</button>
+        </div>
+        <div class="progress">
+          <input type="range" id="seek" min="0" max="100" step="1" value="0" aria-label="Positie in de aflevering" disabled>
+          <div class="progress__dots" aria-hidden="true"><div class="progress__fill" id="fill"></div></div>
+        </div>
+        <p class="player__time"><span id="time-now">0:00</span> / <span id="time-total">0:00</span> · <a id="download" href="#" download>Download mp3</a></p>
+      </div>
+      <ul class="stories" id="stories"></ul>
+      <audio id="audio" preload="metadata"></audio>
+    </section>
+
+    <h2 class="row-title" id="prev-title">Vorige week</h2>
+    <section class="week week--small" id="week-prev" aria-label="Vorige week"></section>
+
+    <div id="older-wrap" hidden>
+      <h2 class="row-title">Eerder</h2>
+      <ul class="older" id="older"></ul>
+    </div>
+  </main>
+
+  <footer class="foot" id="rss">
+    <p>Deze podcast wordt gemaakt en voorgelezen door AI. Bij elk verhaal staat de bron, zodat je het zelf kunt nalezen. Alleen de recentste afleveringen blijven online.</p>
+    <p class="foot__links">
+      <button type="button" class="linklike" id="copy-rss">Kopieer de RSS-link voor je podcastapp</button>
+      <span id="copy-status" role="status"></span>
+    </p>
+  </footer>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

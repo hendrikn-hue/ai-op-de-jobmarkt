@@ -1,0 +1,33 @@
+{
+  "episodes": [
+    {
+      "date": "2026-12-18",
+      "title": "SAP neemt het Gentse TechWolf over",
+      "stories": [
+        {
+          "t": "SAP koopt TechWolf voor zijn HR-software SuccessFactors",
+          "src": "Recruitmenttech.nl"
+        },
+        {
+          "t": "Washington start een hub over AI en werk, met LinkedIn, Indeed en Randstad",
+          "src": "Staffing Industry Analysts"
+        },
+        {
+          "t": "Kello haalt 3,71 miljoen dollar op voor een zoekmachine voor mensen",
+          "src": "TechRSeries"
+        },
+        {
+          "t": "38 procent van de Amerikaanse professionals zoekt begin 2027 een nieuwe job",
+          "src": "Staffing Industry Analysts"
+        },
+        {
+          "t": "Colorado: wat de AI-wet vanaf 1 januari van werkgevers vraagt",
+          "src": "PYMNTS"
+        }
+      ],
+      "file": "episodes/2026-12-18.mp3",
+      "duration": 414,
+      "bytes": 2071484
+    }
+  ]
+}
