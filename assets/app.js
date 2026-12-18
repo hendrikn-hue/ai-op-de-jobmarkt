@@ -190,6 +190,13 @@
     } catch (e) { /* niet elke browser kent deze acties */ }
   }
 
+  /* Knop in de kop: nieuwste aflevering afspelen en naar de speler gaan */
+  $('hero-play').addEventListener('click', function () {
+    if (!episodes.length) return;
+    select(episodes[0].date, true);
+    $('speler').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
   /* RSS-link kopiëren */
   var feedUrl = new URL('feed.xml', location.href).href;
   $('copy-rss').addEventListener('click', function () {
