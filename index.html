@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI op de Jobmarkt</title>
 <meta name="description" content="Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten.">
-<meta name="theme-color" content="#A9CDBD">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/cover-180.png">
 <link rel="alternate" type="application/rss+xml" title="AI op de Jobmarkt" href="feed.xml">
@@ -14,59 +14,94 @@
 <meta property="og:image" content="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@900&family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="page">
-  <header class="top">
-    <h1>AI op de Jobmarkt</h1>
-    <p>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten.</p>
-  </header>
+<header class="bar">
+  <div class="bar__in">
+    <a class="brand" href="./" aria-label="AI op de Jobmarkt, naar het begin">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name">AI op de Jobmarkt</span>
+    </a>
+    <a class="btn btn--ghost bar__rss" href="#rss">Abonneer</a>
+  </div>
+</header>
 
-  <main class="card">
-    <h2 class="row-title row-title--first">Deze week</h2>
-    <section class="week week--big" id="week-this" aria-label="Deze week"></section>
+<section class="hero">
+  <div class="hero__in">
+    <p class="eyebrow">Dagelijkse podcast · elke werkdag</p>
+    <h1>Het nieuws over AI op de jobmarkt, in tien minuten</h1>
+    <p class="hero__lead">Elke werkdag rond half acht: wat AI verandert op jobsites, in aanwerving en in rekrutering. Met de bron bij elk verhaal.</p>
+  </div>
+</section>
 
-    <section class="player" aria-label="Gekozen aflevering">
-      <div class="player__main">
-        <p class="player__date" id="cur-date">&nbsp;</p>
-        <h3 class="player__title" id="cur-title">Afleveringen laden…</h3>
-        <div class="player__controls">
-          <button type="button" class="play" id="play" disabled>
-            <svg class="icon-play" width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1 L19 11 L2 21 Z" fill="currentColor"/></svg>
-            <svg class="icon-pause" width="20" height="22" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1h6v20H2zM12 1h6v20h-6z" fill="currentColor"/></svg>
-            <span id="play-label">Beluister</span>
-          </button>
-          <button type="button" class="speed" id="speed" aria-label="Afspeelsnelheid">1×</button>
-        </div>
-        <div class="progress">
-          <input type="range" id="seek" min="0" max="100" step="1" value="0" aria-label="Positie in de aflevering" disabled>
-          <div class="progress__dots" aria-hidden="true"><div class="progress__fill" id="fill"></div></div>
-        </div>
-        <p class="player__time"><span id="time-now">0:00</span> / <span id="time-total">0:00</span> · <a id="download" href="#" download>Download mp3</a></p>
-      </div>
-      <ul class="stories" id="stories"></ul>
-      <audio id="audio" preload="metadata"></audio>
-    </section>
-
-    <h2 class="row-title" id="prev-title">Vorige week</h2>
-    <section class="week week--small" id="week-prev" aria-label="Vorige week"></section>
-
-    <div id="older-wrap" hidden>
-      <h2 class="row-title">Eerder</h2>
-      <ul class="older" id="older"></ul>
+<main class="page">
+  <section class="block" aria-labelledby="t-this">
+    <div class="block__head">
+      <h2 class="row-title" id="t-this">Deze week</h2>
+      <p class="block__hint">Kies een dag om te luisteren</p>
     </div>
-  </main>
+    <div class="week week--big" id="week-this"></div>
+  </section>
 
-  <footer class="foot" id="rss">
-    <p>Deze podcast wordt gemaakt en voorgelezen door AI. Bij elk verhaal staat de bron, zodat je het zelf kunt nalezen. Alleen de recentste afleveringen blijven online.</p>
-    <p class="foot__links">
-      <button type="button" class="linklike" id="copy-rss">Kopieer de RSS-link voor je podcastapp</button>
+  <section class="player" aria-label="Gekozen aflevering">
+    <div class="player__main">
+      <p class="player__date" id="cur-date">&nbsp;</p>
+      <h3 class="player__title" id="cur-title">Afleveringen laden…</h3>
+      <div class="player__controls">
+        <button type="button" class="play" id="play" disabled>
+          <svg class="icon-play" width="18" height="20" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1 L19 11 L2 21 Z" fill="currentColor"/></svg>
+          <svg class="icon-pause" width="18" height="20" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1h6v20H2zM12 1h6v20h-6z" fill="currentColor"/></svg>
+          <span id="play-label">Beluister</span>
+        </button>
+        <button type="button" class="speed" id="speed" aria-label="Afspeelsnelheid">1×</button>
+      </div>
+      <div class="progress">
+        <input type="range" id="seek" min="0" max="100" step="1" value="0" aria-label="Positie in de aflevering" disabled>
+        <div class="progress__dots" aria-hidden="true"><div class="progress__fill" id="fill"></div></div>
+      </div>
+      <p class="player__time"><span id="time-now">0:00</span> / <span id="time-total">0:00</span> · <a id="download" href="#" download>Download mp3</a></p>
+    </div>
+    <div class="player__side">
+      <h4 class="stories__title">In deze aflevering</h4>
+      <ul class="stories" id="stories"></ul>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+  </section>
+
+  <section class="block" aria-labelledby="prev-title">
+    <div class="block__head">
+      <h2 class="row-title" id="prev-title">Vorige week</h2>
+    </div>
+    <div class="week week--small" id="week-prev"></div>
+  </section>
+
+  <section class="block" id="older-wrap" hidden aria-labelledby="t-older">
+    <div class="block__head">
+      <h2 class="row-title" id="t-older">Eerder</h2>
+    </div>
+    <ul class="older" id="older"></ul>
+  </section>
+
+  <section class="cta" id="rss" aria-labelledby="t-rss">
+    <div>
+      <h2 id="t-rss">Luister in je podcastapp</h2>
+      <p>Voeg de RSS-link toe in Apple Podcasts, Pocket Casts, Overcast of een andere app, en elke nieuwe aflevering staat ’s&nbsp;ochtends klaar.</p>
+    </div>
+    <div class="cta__act">
+      <button type="button" class="btn btn--primary" id="copy-rss">Kopieer de RSS-link</button>
       <span id="copy-status" role="status"></span>
-    </p>
-  </footer>
-</div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <p class="foot__name">AI op de Jobmarkt</p>
+    <p>Deze podcast wordt gemaakt en voorgelezen door AI. Bij elk verhaal staat de bron, zodat je het zelf kunt nalezen. Alleen de recentste afleveringen blijven online.</p>
+  </div>
+</footer>
 <script src="assets/app.js"></script>
 </body>
 </html>
