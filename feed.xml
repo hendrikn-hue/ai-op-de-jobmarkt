@@ -6,7 +6,7 @@
     <atom:link href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</description>
     <language>nl</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:50:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:13:15 +0000</lastBuildDate>
     <itunes:author>Hendrik</itunes:author>
     <itunes:summary>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</itunes:summary>
     <itunes:image href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg"/>
@@ -31,6 +31,84 @@
       <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-18</link>
       <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-18.mp3" length="2071484" type="audio/mpeg"/>
       <itunes:duration>00:06:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Talview aangeklaagd om zijn AI-interviews</title>
+      <description><![CDATA[<p>donderdag 17 december 2026</p><ul><li>Groepsklacht noemt AI-interviews van Talview een illegale leugendetector (Staffing Industry Analysts)</li>
+<li>63 procent van de werkzoekenden poetst ervaring op met een chatbot (TechRadar via Mezha)</li>
+<li>2 op de 5 Amerikanen vermoeden dat AI hun sollicitatie schaadde (Business Wire)</li>
+<li>India werft 29 procent meer AI-profielen aan (ANI)</li>
+<li>New York: minder startersvacatures in beroepen met veel AI (governor.ny.gov)</li>
+<li>Colorado stelt de handhaving van de AI-wet uit tot april (Bloomberg Law)</li></ul>]]></description>
+      <itunes:summary>Groepsklacht noemt AI-interviews van Talview een illegale leugendetector (Staffing Industry Analysts) · 63 procent van de werkzoekenden poetst ervaring op met een chatbot (TechRadar via Mezha) · 2 op de 5 Amerikanen vermoeden dat AI hun sollicitatie schaadde (Business Wire) · India werft 29 procent meer AI-profielen aan (ANI) · New York: minder startersvacatures in beroepen met veel AI (governor.ny.gov) · Colorado stelt de handhaving van de AI-wet uit tot april (Bloomberg Law)</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-17</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-17</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-17.mp3" length="1764814" type="audio/mpeg"/>
+      <itunes:duration>00:05:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Europa wil geen ontslag door een algoritme</title>
+      <description><![CDATA[<p>woensdag 16 december 2026</p><ul><li>De Commissie stelt de Quality Jobs Act voor (Eunews)</li>
+<li>Nepjobs met een chatbot als recruiter lokken mensen naar het Russische leger (Anthropic)</li>
+<li>82 procent van de sollicitanten wil een mens bij het jobaanbod (TNGlobal)</li>
+<li>Recruitable lanceert een sourcing-agent voor kleine bureaus (GlobeNewswire)</li>
+<li>HireFoundry.ai laat mensen elk veld van de scorekaart nakijken (GlobeNewswire)</li></ul>]]></description>
+      <itunes:summary>De Commissie stelt de Quality Jobs Act voor (Eunews) · Nepjobs met een chatbot als recruiter lokken mensen naar het Russische leger (Anthropic) · 82 procent van de sollicitanten wil een mens bij het jobaanbod (TNGlobal) · Recruitable lanceert een sourcing-agent voor kleine bureaus (GlobeNewswire) · HireFoundry.ai laat mensen elk veld van de scorekaart nakijken (GlobeNewswire)</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-16</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-16</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-16.mp3" length="1724717" type="audio/mpeg"/>
+      <itunes:duration>00:05:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Driekwart van de geblokkeerde nepjobsites komt van AI</title>
+      <description><![CDATA[<p>dinsdag 15 december 2026</p><ul><li>JobLeads blokkeert 212 bronnen met nepjobs (EIN Presswire)</li>
+<li>Eurocommissaris Mînzatu wil menselijk toezicht bij rekrutering (AI Weekly)</li>
+<li>Talvio lanceert AI-interviews met een Career Passport (Business Standard)</li>
+<li>Opinie: laat AI eerst het papierwerk oplossen (Fast Company)</li>
+<li>AI vertraagt aanwervingen in 86 Australische beroepen (Particle)</li></ul>]]></description>
+      <itunes:summary>JobLeads blokkeert 212 bronnen met nepjobs (EIN Presswire) · Eurocommissaris Mînzatu wil menselijk toezicht bij rekrutering (AI Weekly) · Talvio lanceert AI-interviews met een Career Passport (Business Standard) · Opinie: laat AI eerst het papierwerk oplossen (Fast Company) · AI vertraagt aanwervingen in 86 Australische beroepen (Particle)</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-15</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-15</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-15.mp3" length="1827781" type="audio/mpeg"/>
+      <itunes:duration>00:06:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Accenture trekt selecties in na vermoeden van fraude</title>
+      <description><![CDATA[<p>maandag 14 december 2026</p><ul><li>Meer dan 25 Indiase studenten verliezen hun selectie (Economic Times)</li>
+<li>Uitgelekt: wat er in de Europese Quality Jobs Act staat (Euronews)</li>
+<li>Doorverwezen kandidaten krijgen veel vaker een gesprek (DataCamp)</li></ul>]]></description>
+      <itunes:summary>Meer dan 25 Indiase studenten verliezen hun selectie (Economic Times) · Uitgelekt: wat er in de Europese Quality Jobs Act staat (Euronews) · Doorverwezen kandidaten krijgen veel vaker een gesprek (DataCamp)</itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-14</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-14</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-14.mp3" length="1362539" type="audio/mpeg"/>
+      <itunes:duration>00:04:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>AI-interviews via een gewone telefoonlijn</title>
+      <description><![CDATA[<p>vrijdag 11 december 2026</p><ul><li>HireFoundry.ai belt kandidaten voor massawerving (GlobeNewswire)</li>
+<li>ApplicantX spoort nepkandidaten op in Oracle (Persbericht)</li>
+<li>Jersey Hired zoekt jobs op basis van je cv (PR Newswire)</li>
+<li>Oudere werkzoekenden verzwijgen hun AI-gebruik (TheStreet)</li></ul>]]></description>
+      <itunes:summary>HireFoundry.ai belt kandidaten voor massawerving (GlobeNewswire) · ApplicantX spoort nepkandidaten op in Oracle (Persbericht) · Jersey Hired zoekt jobs op basis van je cv (PR Newswire) · Oudere werkzoekenden verzwijgen hun AI-gebruik (TheStreet)</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-11</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-11</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-11.mp3" length="1109271" type="audio/mpeg"/>
+      <itunes:duration>00:03:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

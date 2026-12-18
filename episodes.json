@@ -28,6 +28,143 @@
       "file": "episodes/2026-12-18.mp3",
       "duration": 414,
       "bytes": 2071484
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Talview aangeklaagd om zijn AI-interviews",
+      "stories": [
+        {
+          "t": "Groepsklacht noemt AI-interviews van Talview een illegale leugendetector",
+          "src": "Staffing Industry Analysts"
+        },
+        {
+          "t": "63 procent van de werkzoekenden poetst ervaring op met een chatbot",
+          "src": "TechRadar via Mezha"
+        },
+        {
+          "t": "2 op de 5 Amerikanen vermoeden dat AI hun sollicitatie schaadde",
+          "src": "Business Wire"
+        },
+        {
+          "t": "India werft 29 procent meer AI-profielen aan",
+          "src": "ANI"
+        },
+        {
+          "t": "New York: minder startersvacatures in beroepen met veel AI",
+          "src": "governor.ny.gov"
+        },
+        {
+          "t": "Colorado stelt de handhaving van de AI-wet uit tot april",
+          "src": "Bloomberg Law"
+        }
+      ],
+      "file": "episodes/2026-12-17.mp3",
+      "duration": 353,
+      "bytes": 1764814
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Europa wil geen ontslag door een algoritme",
+      "stories": [
+        {
+          "t": "De Commissie stelt de Quality Jobs Act voor",
+          "src": "Eunews"
+        },
+        {
+          "t": "Nepjobs met een chatbot als recruiter lokken mensen naar het Russische leger",
+          "src": "Anthropic"
+        },
+        {
+          "t": "82 procent van de sollicitanten wil een mens bij het jobaanbod",
+          "src": "TNGlobal"
+        },
+        {
+          "t": "Recruitable lanceert een sourcing-agent voor kleine bureaus",
+          "src": "GlobeNewswire"
+        },
+        {
+          "t": "HireFoundry.ai laat mensen elk veld van de scorekaart nakijken",
+          "src": "GlobeNewswire"
+        }
+      ],
+      "file": "episodes/2026-12-16.mp3",
+      "duration": 345,
+      "bytes": 1724717
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Driekwart van de geblokkeerde nepjobsites komt van AI",
+      "stories": [
+        {
+          "t": "JobLeads blokkeert 212 bronnen met nepjobs",
+          "src": "EIN Presswire"
+        },
+        {
+          "t": "Eurocommissaris Mînzatu wil menselijk toezicht bij rekrutering",
+          "src": "AI Weekly"
+        },
+        {
+          "t": "Talvio lanceert AI-interviews met een Career Passport",
+          "src": "Business Standard"
+        },
+        {
+          "t": "Opinie: laat AI eerst het papierwerk oplossen",
+          "src": "Fast Company"
+        },
+        {
+          "t": "AI vertraagt aanwervingen in 86 Australische beroepen",
+          "src": "Particle"
+        }
+      ],
+      "file": "episodes/2026-12-15.mp3",
+      "duration": 365,
+      "bytes": 1827781
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Accenture trekt selecties in na vermoeden van fraude",
+      "stories": [
+        {
+          "t": "Meer dan 25 Indiase studenten verliezen hun selectie",
+          "src": "Economic Times"
+        },
+        {
+          "t": "Uitgelekt: wat er in de Europese Quality Jobs Act staat",
+          "src": "Euronews"
+        },
+        {
+          "t": "Doorverwezen kandidaten krijgen veel vaker een gesprek",
+          "src": "DataCamp"
+        }
+      ],
+      "file": "episodes/2026-12-14.mp3",
+      "duration": 272,
+      "bytes": 1362539
+    },
+    {
+      "date": "2026-12-11",
+      "title": "AI-interviews via een gewone telefoonlijn",
+      "stories": [
+        {
+          "t": "HireFoundry.ai belt kandidaten voor massawerving",
+          "src": "GlobeNewswire"
+        },
+        {
+          "t": "ApplicantX spoort nepkandidaten op in Oracle",
+          "src": "Persbericht"
+        },
+        {
+          "t": "Jersey Hired zoekt jobs op basis van je cv",
+          "src": "PR Newswire"
+        },
+        {
+          "t": "Oudere werkzoekenden verzwijgen hun AI-gebruik",
+          "src": "TheStreet"
+        }
+      ],
+      "file": "episodes/2026-12-11.mp3",
+      "duration": 222,
+      "bytes": 1109271
     }
   ]
 }
