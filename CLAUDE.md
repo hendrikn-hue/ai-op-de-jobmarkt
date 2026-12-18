@@ -9,7 +9,7 @@ Er is geen build-stap en geen framework. GitHub Pages serveert de bestanden op `
 
 | Bestand | Wat het is |
 |---|---|
-| `index.html` | De enige pagina. Ontwerp "Prikklok": weekrijen met vijf tegels (ma–vr), een speler en de verhalen van de gekozen aflevering. |
+| `index.html` | De enige pagina. Lichtblauwe kop, rood accent en pastelvlakken (Poppins en Nunito Sans): weekrijen met vijf tegels (ma–vr), een speler en de verhalen van de gekozen aflevering. |
 | `assets/style.css` | Opmaak. Onder 760 px breed worden de tegels een compacte rij van vijf (gsm). |
 | `assets/app.js` | Leest `episodes.json`, tekent "Deze week", "Vorige week" en "Eerder", en stuurt de speler (afspelen, spoelen, snelheid, bediening op het vergrendelscherm). |
 | `episodes.json` | De lijst van afleveringen die online staan, nieuwste eerst. Wordt door het script geschreven, niet met de hand. |

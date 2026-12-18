@@ -14,91 +14,126 @@
 <meta property="og:image" content="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Poppins:wght@600;700&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="bar">
   <div class="bar__in">
     <a class="brand" href="./" aria-label="AI op de Jobmarkt, naar het begin">
-      <span class="brand__mark" aria-hidden="true"></span>
+      <img class="brand__mark" src="assets/favicon.svg" alt="" width="36" height="36">
       <span class="brand__name">AI op de Jobmarkt</span>
     </a>
-    <a class="btn btn--ghost bar__rss" href="#rss">Abonneer</a>
+    <a class="bar__link" href="#rss">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="4.5" cy="15.5" r="2" fill="currentColor"/><path d="M3 9a8 8 0 0 1 8 8M3 3a14 14 0 0 1 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      Abonneer
+    </a>
   </div>
 </header>
 
 <section class="hero">
   <div class="hero__in">
-    <p class="eyebrow">Dagelijkse podcast · elke werkdag</p>
-    <h1>Het nieuws over AI op de jobmarkt, in tien minuten</h1>
-    <p class="hero__lead">Elke werkdag rond half acht: wat AI verandert op jobsites, in aanwerving en in rekrutering. Met de bron bij elk verhaal.</p>
+    <div class="hero__text">
+      <h1>AI op de Jobmarkt<span class="dot">.</span></h1>
+      <p>Elke werkdag rond half acht: wat AI verandert op jobsites, in aanwerving en in rekrutering. In hoogstens tien minuten, met de bron bij elk verhaal.</p>
+      <button type="button" class="btn btn--rood" id="hero-play">Beluister de nieuwste aflevering</button>
+    </div>
+    <svg class="hero__art" viewBox="0 0 360 300" aria-hidden="true">
+      <g fill="none" stroke="#2D3132" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="150" y="40" width="190" height="200" rx="6" fill="#fff" transform="rotate(6 245 140)"/>
+        <g transform="rotate(6 245 140)">
+          <line x1="150" y1="84" x2="340" y2="84"/>
+          <line x1="190" y1="28" x2="190" y2="54"/>
+          <line x1="300" y1="28" x2="300" y2="54"/>
+        </g>
+      </g>
+      <g fill="#7B3F98" transform="rotate(6 245 140)">
+        <rect x="168" y="104" width="22" height="16"/><rect x="202" y="104" width="22" height="16"/><rect x="236" y="104" width="22" height="16"/><rect x="270" y="104" width="22" height="16"/><rect x="304" y="104" width="22" height="16"/>
+        <rect x="168" y="136" width="22" height="16"/><rect x="202" y="136" width="22" height="16"/><rect x="236" y="136" width="22" height="16"/><rect x="270" y="136" width="22" height="16"/><rect x="304" y="136" width="22" height="16"/>
+        <rect x="168" y="168" width="22" height="16"/><rect x="202" y="168" width="22" height="16"/><rect x="236" y="168" width="22" height="16"/><rect x="270" y="168" width="22" height="16"/>
+        <rect x="304" y="168" width="22" height="16" fill="#E4304A"/>
+      </g>
+      <path d="M58 300 L110 150 L162 300 Z" fill="#2D3132"/>
+      <g fill="#fff" stroke="#2D3132" stroke-width="4" stroke-linejoin="round">
+        <rect x="70" y="40" width="80" height="130" rx="40"/>
+      </g>
+      <g stroke="#2D3132" stroke-width="4" stroke-linecap="round" fill="none">
+        <line x1="88" y1="80" x2="132" y2="80"/><line x1="88" y1="100" x2="132" y2="100"/><line x1="88" y1="120" x2="132" y2="120"/>
+        <path d="M50 110 a60 60 0 0 0 120 0"/>
+        <path d="M28 70 q-14 40 0 80" stroke="#E4304A"/>
+        <path d="M10 56 q-22 54 0 108" stroke="#E4304A" opacity=".5"/>
+      </g>
+    </svg>
   </div>
 </section>
 
-<main class="page">
-  <section class="block" aria-labelledby="t-this">
-    <div class="block__head">
-      <h2 class="row-title" id="t-this">Deze week</h2>
-      <p class="block__hint">Kies een dag om te luisteren</p>
+<main>
+  <section class="sectie" aria-labelledby="t-this">
+    <div class="sectie__kop">
+      <h2 id="t-this">Deze week<span class="dot">.</span></h2>
+      <p>Kies een dag om de aflevering te beluisteren.</p>
     </div>
     <div class="week week--big" id="week-this"></div>
   </section>
 
-  <section class="player" aria-label="Gekozen aflevering">
-    <div class="player__main">
-      <p class="player__date" id="cur-date">&nbsp;</p>
-      <h3 class="player__title" id="cur-title">Afleveringen laden…</h3>
-      <div class="player__controls">
-        <button type="button" class="play" id="play" disabled>
-          <svg class="icon-play" width="18" height="20" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1 L19 11 L2 21 Z" fill="currentColor"/></svg>
-          <svg class="icon-pause" width="18" height="20" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1h6v20H2zM12 1h6v20h-6z" fill="currentColor"/></svg>
-          <span id="play-label">Beluister</span>
-        </button>
-        <button type="button" class="speed" id="speed" aria-label="Afspeelsnelheid">1×</button>
+  <section class="player" id="speler" aria-label="Gekozen aflevering">
+    <div class="player__in">
+      <div class="player__main">
+        <p class="player__date" id="cur-date">&nbsp;</p>
+        <h3 class="player__title" id="cur-title">Afleveringen laden…</h3>
+        <div class="player__controls">
+          <button type="button" class="play" id="play" disabled>
+            <svg class="icon-play" width="16" height="18" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1 L19 11 L2 21 Z" fill="currentColor"/></svg>
+            <svg class="icon-pause" width="16" height="18" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1h6v20H2zM12 1h6v20h-6z" fill="currentColor"/></svg>
+            <span id="play-label">Beluister</span>
+          </button>
+          <button type="button" class="speed" id="speed" aria-label="Afspeelsnelheid">1×</button>
+        </div>
+        <div class="progress">
+          <input type="range" id="seek" min="0" max="100" step="1" value="0" aria-label="Positie in de aflevering" disabled>
+          <div class="progress__dots" aria-hidden="true"><div class="progress__fill" id="fill"></div></div>
+        </div>
+        <p class="player__time"><span><span id="time-now">0:00</span> / <span id="time-total">0:00</span></span><a id="download" href="#" download>Download mp3</a></p>
       </div>
-      <div class="progress">
-        <input type="range" id="seek" min="0" max="100" step="1" value="0" aria-label="Positie in de aflevering" disabled>
-        <div class="progress__dots" aria-hidden="true"><div class="progress__fill" id="fill"></div></div>
+      <div class="player__side">
+        <h4 class="stories__title">In deze aflevering</h4>
+        <ol class="stories" id="stories"></ol>
       </div>
-      <p class="player__time"><span id="time-now">0:00</span> / <span id="time-total">0:00</span> · <a id="download" href="#" download>Download mp3</a></p>
-    </div>
-    <div class="player__side">
-      <h4 class="stories__title">In deze aflevering</h4>
-      <ul class="stories" id="stories"></ul>
     </div>
     <audio id="audio" preload="metadata"></audio>
   </section>
 
-  <section class="block" aria-labelledby="prev-title">
-    <div class="block__head">
-      <h2 class="row-title" id="prev-title">Vorige week</h2>
+  <section class="sectie" aria-labelledby="prev-title">
+    <div class="sectie__kop">
+      <h2 id="prev-title">Vorige week<span class="dot">.</span></h2>
     </div>
     <div class="week week--small" id="week-prev"></div>
   </section>
 
-  <section class="block" id="older-wrap" hidden aria-labelledby="t-older">
-    <div class="block__head">
-      <h2 class="row-title" id="t-older">Eerder</h2>
+  <section class="sectie sectie--eerder" id="older-wrap" hidden aria-labelledby="t-older">
+    <div class="sectie__kop">
+      <h2 id="t-older">Eerder<span class="dot">.</span></h2>
     </div>
     <ul class="older" id="older"></ul>
   </section>
 
   <section class="cta" id="rss" aria-labelledby="t-rss">
-    <div>
-      <h2 id="t-rss">Luister in je podcastapp</h2>
-      <p>Voeg de RSS-link toe in Apple Podcasts, Pocket Casts, Overcast of een andere app, en elke nieuwe aflevering staat ’s&nbsp;ochtends klaar.</p>
-    </div>
-    <div class="cta__act">
-      <button type="button" class="btn btn--primary" id="copy-rss">Kopieer de RSS-link</button>
-      <span id="copy-status" role="status"></span>
+    <div class="cta__in">
+      <div>
+        <h2 id="t-rss">Luister in je podcastapp<span class="dot">.</span></h2>
+        <p>Voeg de RSS-link toe in Apple Podcasts, Pocket Casts, Overcast of een andere app. Elke nieuwe aflevering staat dan ’s&nbsp;ochtends voor je klaar.</p>
+      </div>
+      <div class="cta__act">
+        <button type="button" class="btn btn--rood" id="copy-rss">Kopieer de RSS-link</button>
+        <span id="copy-status" role="status"></span>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="foot">
   <div class="foot__in">
-    <p class="foot__name">AI op de Jobmarkt</p>
+    <p class="foot__name">AI op de Jobmarkt<span class="dot">.</span></p>
     <p>Deze podcast wordt gemaakt en voorgelezen door AI. Bij elk verhaal staat de bron, zodat je het zelf kunt nalezen. Alleen de recentste afleveringen blijven online.</p>
   </div>
 </footer>
