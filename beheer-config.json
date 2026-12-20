@@ -1,0 +1,16 @@
+{
+  "email": "beheer@voorbeeld.be",
+  "repo": "hendrikn-hue/ai-op-de-jobmarkt",
+  "branch": "main",
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "qQIvtloUqQNyXSSyleNVdw=="
+  },
+  "check": {
+    "iv": "YKnCzIAjB4ZTF0Se",
+    "data": "wmtq4+n0l45LwPxXIOhZh1MH"
+  },
+  "token": null
+}

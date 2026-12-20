@@ -370,6 +370,103 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .foot p { margin: 0; max-width: 40em; }
 .foot__name { font-family: Poppins, sans-serif; color: var(--wit); font-weight: 600; font-size: 17px; }
 
+/* Navigatie in de bovenbalk */
+.bar__nav { display: flex; align-items: center; gap: 8px 28px; flex-wrap: wrap; justify-content: flex-end; }
+.bar__link--plain { color: var(--inkt); }
+.bar__link--plain:hover { color: var(--rood-donker); }
+.bar__knop { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; }
+
+/* Kleinere kop voor de extra pagina's */
+.hero--klein .hero__in { grid-template-columns: 1fr; }
+.hero--klein .hero__text { padding: clamp(36px, 6vw, 72px) 0; }
+.hero--klein p { margin-bottom: 0; }
+
+/* Extra afleveringen */
+.omschrijving { margin: 0; white-space: pre-line; }
+.older--eigen button { flex-wrap: nowrap; }
+.older--eigen .tekst { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.older--eigen .o {
+  font-size: 15px;
+  color: var(--grijs);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.older--eigen button[aria-pressed="true"] .o { color: #C9CFD1; }
+.ruimte { height: clamp(48px, 7vw, 80px); }
+.foot a.foot__link { color: var(--wit); }
+
+/* Beheerpagina */
+.beheer__main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(32px, 5vw, 56px) var(--rand) clamp(48px, 7vw, 80px);
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+#stap-beheer { display: flex; flex-direction: column; gap: 32px; }
+.paneel { background: var(--wit); border: 1px solid var(--lijn); padding: clamp(20px, 4vw, 36px); }
+.paneel h2 { margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 28px); font-weight: 600; line-height: 1.25; }
+.paneel > p { margin: 0 0 16px; }
+.formulier { display: flex; flex-direction: column; align-items: stretch; }
+.formulier label { font-weight: 700; margin: 16px 0 6px; }
+.formulier label:first-child { margin-top: 0; }
+.formulier input[type="text"], .formulier input[type="email"], .formulier input[type="password"],
+.formulier input[type="date"], .formulier textarea {
+  font: inherit;
+  color: var(--inkt);
+  background: var(--wit);
+  border: 2px solid #B9C2C5;
+  border-radius: 6px;
+  padding: 10px 12px;
+  min-height: 48px;
+  width: 100%;
+}
+.formulier textarea { resize: vertical; }
+.formulier input:focus, .formulier textarea:focus { border-color: var(--inkt); outline: none; }
+.formulier input[type="file"] { font: inherit; padding: 8px 0; }
+.formulier .btn { align-self: flex-start; margin-top: 24px; }
+.formulier .btn:disabled { opacity: 0.6; }
+.hulp { margin: 6px 0 0; font-size: 15px; color: var(--grijs); }
+.melding { margin: 12px 0 0; min-height: 1.5em; font-weight: 600; color: var(--grijs); }
+.melding:empty { display: none; }
+.melding--fout { color: var(--rood-donker); }
+.melding--ok { color: #1E7A4F; }
+
+.beheerlijst { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--lijn); }
+.beheerlijst li {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--lijn);
+}
+.beheerlijst li.leeg { color: var(--grijs); }
+.beheerlijst .info { min-width: 0; }
+.beheerlijst p { margin: 0; }
+.beheerlijst .kop { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 15px; color: var(--grijs); }
+.beheerlijst .t { font-weight: 700; margin-top: 4px; overflow-wrap: anywhere; }
+.beheerlijst .o { font-size: 15px; white-space: pre-line; overflow-wrap: anywhere; }
+.beheerlijst .tot { font-size: 14px; color: var(--grijs); margin-top: 4px; }
+.label { font-size: 13px; font-weight: 700; padding: 2px 8px; border-radius: 4px; }
+.label--online { background: var(--mint); color: #11524F; }
+.label--gepland { background: var(--hemel); color: #234A5A; }
+.label--verlopen { background: var(--roze); color: var(--rood-donker); }
+.knop-wis {
+  flex: none;
+  background: var(--wit);
+  border: 2px solid var(--rood);
+  color: var(--rood-donker);
+  border-radius: 6px;
+  min-height: 44px;
+  padding: 6px 14px;
+  font-weight: 700;
+}
+.knop-wis:hover:not(:disabled), .knop-wis[data-zeker="1"] { background: var(--rood); color: var(--wit); }
+
 /* Gsm: tegels worden een compacte rij van vijf */
 @media (max-width: 760px) {
   body { font-size: 16px; }
@@ -392,6 +489,10 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   .player__in { grid-template-columns: 1fr; gap: 28px; }
   .stories .src { font-size: 14px; }
   .older .d { min-width: 0; width: 100%; font-size: 14px; }
+  .bar__nav { gap: 0 16px; }
+  .bar__link { font-size: 15px; }
+  .older--eigen button { flex-wrap: wrap; }
+  .beheerlijst li { flex-direction: column; gap: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

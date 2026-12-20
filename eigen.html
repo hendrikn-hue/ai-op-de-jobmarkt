@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extra afleveringen · AI op de Jobmarkt</title>
+<meta name="description" content="Extra afleveringen van AI op de Jobmarkt, los van het dagelijkse nieuws.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/cover-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Poppins:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="bar__in">
+    <a class="brand" href="./" aria-label="AI op de Jobmarkt, naar het begin">
+      <img class="brand__mark" src="assets/favicon.svg" alt="" width="36" height="36">
+      <span class="brand__name">AI op de Jobmarkt</span>
+    </a>
+    <nav class="bar__nav" aria-label="Pagina's">
+      <a class="bar__link bar__link--plain" href="./">Dagelijks nieuws</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero--klein">
+  <div class="hero__in">
+    <div class="hero__text">
+      <h1>Extra afleveringen<span class="dot">.</span></h1>
+      <p>Losse afleveringen naast het dagelijkse nieuws. Elke aflevering blijft tien dagen online.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="player" id="speler" aria-label="Gekozen aflevering">
+    <div class="player__in">
+      <div class="player__main">
+        <p class="player__date" id="cur-date">&nbsp;</p>
+        <h3 class="player__title" id="cur-title">Afleveringen laden…</h3>
+        <div class="player__controls">
+          <button type="button" class="play" id="play" disabled>
+            <svg class="icon-play" width="16" height="18" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1 L19 11 L2 21 Z" fill="currentColor"/></svg>
+            <svg class="icon-pause" width="16" height="18" viewBox="0 0 20 22" aria-hidden="true"><path d="M2 1h6v20H2zM12 1h6v20h-6z" fill="currentColor"/></svg>
+            <span id="play-label">Beluister</span>
+          </button>
+          <button type="button" class="speed" id="speed" aria-label="Afspeelsnelheid">1×</button>
+        </div>
+        <div class="progress">
+          <input type="range" id="seek" min="0" max="100" step="1" value="0" aria-label="Positie in de aflevering" disabled>
+          <div class="progress__dots" aria-hidden="true"><div class="progress__fill" id="fill"></div></div>
+        </div>
+        <p class="player__time"><span><span id="time-now">0:00</span> / <span id="time-total">0:00</span></span><a id="download" href="#" download hidden>Download mp3</a></p>
+      </div>
+      <div class="player__side">
+        <h4 class="stories__title">Over deze aflevering</h4>
+        <p class="omschrijving" id="cur-desc"></p>
+      </div>
+    </div>
+    <audio id="audio" preload="metadata"></audio>
+  </section>
+
+  <section class="sectie" id="lijst-wrap" aria-labelledby="t-lijst">
+    <div class="sectie__kop">
+      <h2 id="t-lijst">Alle extra afleveringen<span class="dot">.</span></h2>
+    </div>
+    <ul class="older older--eigen" id="lijst"></ul>
+  </section>
+  <div class="ruimte"></div>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <p class="foot__name">AI op de Jobmarkt<span class="dot">.</span></p>
+    <p>Extra afleveringen verdwijnen tien dagen na hun datum. Het dagelijkse nieuws vind je op <a href="./" class="foot__link">de startpagina</a>.</p>
+  </div>
+</footer>
+<script src="assets/eigen-regels.js"></script>
+<script src="assets/eigen.js"></script>
+</body>
+</html>
