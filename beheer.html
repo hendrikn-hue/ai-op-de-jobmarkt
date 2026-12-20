@@ -5,59 +5,61 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beheer · AI op de Jobmarkt</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#F6F6F1">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Poppins:wght@600;700&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="beheer">
-<header class="bar">
-  <div class="bar__in">
-    <a class="brand" href="./" aria-label="AI op de Jobmarkt, naar het begin">
-      <img class="brand__mark" src="assets/favicon.svg" alt="" width="36" height="36">
-      <span class="brand__name">AI op de Jobmarkt</span>
+<body>
+<header class="sticky top-0 z-10 border-b border-lijn bg-papier/90 backdrop-blur">
+  <div class="kader flex min-h-16 items-center justify-between gap-4 px-5 md:px-8">
+    <a class="flex items-center gap-3 font-semibold tracking-tight no-underline" href="./" aria-label="AI op de Jobmarkt, naar het begin">
+      <img class="size-8" src="assets/favicon.svg" alt="" width="32" height="32">
+      <span class="max-md:hidden">AI op de Jobmarkt</span>
     </a>
-    <nav class="bar__nav" aria-label="Pagina's">
-      <a class="bar__link bar__link--plain" href="eigen.html">Extra afleveringen</a>
-      <button type="button" class="bar__link bar__knop" id="afmelden" hidden>Afmelden</button>
+    <nav class="flex items-center gap-x-6 max-md:gap-x-4" aria-label="Pagina's">
+      <a class="navlink" href="eigen.html">Extra afleveringen</a>
+      <button type="button" class="btn-rand min-h-10 px-4 text-sm" id="afmelden" hidden>Afmelden</button>
     </nav>
   </div>
 </header>
 
-<section class="hero hero--klein">
-  <div class="hero__in">
-    <div class="hero__text">
-      <h1>Beheer<span class="dot">.</span></h1>
-      <p>Voeg extra afleveringen toe of verwijder ze. Ze verschijnen op de pagina <a href="eigen.html">Extra afleveringen</a> en verdwijnen tien dagen na hun datum.</p>
+<main>
+  <section class="rij">
+    <div class="mx-auto max-w-3xl border-x border-lijn raster px-6 py-12 md:px-10 md:py-14">
+      <p class="kicker mb-5"><b>●</b> Alleen voor de maker</p>
+      <h1 class="mb-4 text-4xl leading-[1.05] font-semibold tracking-[-0.03em] md:text-5xl">Beheer</h1>
+      <p class="max-w-[34em] text-lg text-grijs">Voeg extra afleveringen toe of verwijder ze. Ze verschijnen op de pagina <a href="eigen.html">Extra afleveringen</a> en verdwijnen tien dagen na hun datum.</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<main class="beheer__main">
+  <div class="mx-auto max-w-3xl border-x border-lijn">
 
   <!-- 1. Aanmelden -->
   <section class="paneel" id="stap-login" aria-labelledby="t-login">
-    <h2 id="t-login">Aanmelden<span class="dot">.</span></h2>
+    <p class="kicker mb-2"><b>01</b> / Toegang</p>
+    <h2 id="t-login">Aanmelden</h2>
     <form id="login-form" class="formulier" novalidate>
       <label for="login-email">E-mailadres</label>
       <input id="login-email" name="email" type="email" autocomplete="username" required>
       <label for="login-pw">Paswoord</label>
       <input id="login-pw" name="password" type="password" autocomplete="current-password" required>
-      <button type="submit" class="btn btn--rood" id="login-knop">Aanmelden</button>
+      <button type="submit" class="btn-donker" id="login-knop">Aanmelden</button>
       <p class="melding" id="login-melding" role="status"></p>
     </form>
   </section>
 
   <!-- 2. GitHub-sleutel instellen (eenmalig) -->
   <section class="paneel" id="stap-sleutel" hidden aria-labelledby="t-sleutel">
-    <h2 id="t-sleutel">GitHub-sleutel instellen<span class="dot">.</span></h2>
+    <p class="kicker mb-2"><b>02</b> / Eenmalig</p>
+    <h2 id="t-sleutel">GitHub-sleutel instellen</h2>
     <p>Om afleveringen op de site te zetten heeft deze pagina een GitHub-sleutel (token) nodig die alleen deze repository mag aanpassen. Plak hem hieronder. Hij wordt versleuteld met je paswoord en zo bewaard; het paswoord zelf wordt nergens opgeslagen.</p>
     <form id="sleutel-form" class="formulier" novalidate>
       <label for="sleutel">GitHub-token</label>
       <input id="sleutel" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required>
-      <button type="submit" class="btn btn--rood" id="sleutel-knop">Sleutel bewaren</button>
+      <button type="submit" class="btn-donker" id="sleutel-knop">Sleutel bewaren</button>
       <p class="melding" id="sleutel-melding" role="status"></p>
     </form>
   </section>
@@ -65,7 +67,8 @@
   <!-- 3. Beheren -->
   <div id="stap-beheer" hidden>
     <section class="paneel" aria-labelledby="t-nieuw">
-      <h2 id="t-nieuw">Nieuwe aflevering<span class="dot">.</span></h2>
+      <p class="kicker mb-2"><b>01</b> / Toevoegen</p>
+      <h2 id="t-nieuw">Nieuwe aflevering</h2>
       <form id="nieuw-form" class="formulier" novalidate>
         <label for="n-titel">Titel</label>
         <input id="n-titel" type="text" maxlength="120" required>
@@ -77,35 +80,39 @@
         <label for="n-bestand">Mp3-bestand</label>
         <input id="n-bestand" type="file" accept=".mp3,audio/mpeg" required>
         <p class="hulp" id="limiet-hulp">Hoogstens 20 MB en 30 minuten.</p>
-        <button type="submit" class="btn btn--rood" id="nieuw-knop">Uploaden</button>
+        <button type="submit" class="btn-donker" id="nieuw-knop">Uploaden</button>
         <p class="melding" id="nieuw-melding" role="status"></p>
       </form>
     </section>
 
     <section class="paneel" aria-labelledby="t-lijst">
-      <h2 id="t-lijst">Afleveringen<span class="dot">.</span></h2>
+      <p class="kicker mb-2"><b>02</b> / Overzicht</p>
+      <h2 id="t-lijst">Afleveringen</h2>
       <p class="melding" id="lijst-melding" role="status"></p>
       <ul class="beheerlijst" id="beheerlijst"></ul>
     </section>
 
     <section class="paneel" aria-labelledby="t-pw">
-      <h2 id="t-pw">Paswoord wijzigen<span class="dot">.</span></h2>
+      <p class="kicker mb-2"><b>03</b> / Instellingen</p>
+      <h2 id="t-pw">Paswoord wijzigen</h2>
       <form id="pw-form" class="formulier" novalidate>
         <label for="pw-nieuw">Nieuw paswoord (minstens 12 tekens)</label>
         <input id="pw-nieuw" type="password" autocomplete="new-password" minlength="12" required>
         <label for="pw-herhaal">Herhaal het nieuwe paswoord</label>
         <input id="pw-herhaal" type="password" autocomplete="new-password" minlength="12" required>
-        <button type="submit" class="btn btn--rood" id="pw-knop">Paswoord wijzigen</button>
+        <button type="submit" class="btn-donker" id="pw-knop">Paswoord wijzigen</button>
         <p class="melding" id="pw-melding" role="status"></p>
       </form>
     </section>
   </div>
+  <div class="h-16"></div>
+  </div>
 </main>
 
-<footer class="foot">
-  <div class="foot__in">
-    <p class="foot__name">AI op de Jobmarkt<span class="dot">.</span></p>
-    <p>Beheerpagina voor de extra afleveringen. Het dagelijkse nieuws wordt automatisch gepubliceerd en staat hier los van.</p>
+<footer class="bg-inkt text-zacht">
+  <div class="mx-auto flex max-w-6xl flex-wrap justify-between gap-x-12 gap-y-3 px-5 pt-10 pb-12 text-[15px] md:px-8">
+    <p class="font-semibold text-papier">AI op de Jobmarkt</p>
+    <p class="max-w-[40em]">Beheerpagina voor de extra afleveringen. Het dagelijkse nieuws wordt automatisch gepubliceerd en staat hier los van.</p>
   </div>
 </footer>
 <script src="assets/eigen-regels.js"></script>

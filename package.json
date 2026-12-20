@@ -1,0 +1,13 @@
+{
+  "name": "ai-op-de-jobmarkt",
+  "private": true,
+  "description": "Alleen nodig om de opmaak (assets/site.css) opnieuw te bouwen na een wijziging in het ontwerp.",
+  "scripts": {
+    "css": "tailwindcss -i assets/tailwind.css -o assets/site.css --minify",
+    "css:watch": "tailwindcss -i assets/tailwind.css -o assets/site.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
