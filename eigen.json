@@ -1,1 +1,14 @@
-{"episodes": []}
+{
+  "episodes": [
+    {
+      "id": "2026-12-20-gateway-to-hell-7b99",
+      "date": "2026-12-20",
+      "title": "gateway to hell",
+      "description": "dit is een podcast",
+      "file": "eigen/2026-12-20-gateway-to-hell-7b99.mp3",
+      "duration": 1628,
+      "bytes": 19549550,
+      "added": "2026-12-20T15:39:18.977Z"
+    }
+  ]
+}
