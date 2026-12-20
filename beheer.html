@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beheer · AI op de Jobmarkt</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Poppins:wght@600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="beheer">
+<header class="bar">
+  <div class="bar__in">
+    <a class="brand" href="./" aria-label="AI op de Jobmarkt, naar het begin">
+      <img class="brand__mark" src="assets/favicon.svg" alt="" width="36" height="36">
+      <span class="brand__name">AI op de Jobmarkt</span>
+    </a>
+    <nav class="bar__nav" aria-label="Pagina's">
+      <a class="bar__link bar__link--plain" href="eigen.html">Extra afleveringen</a>
+      <button type="button" class="bar__link bar__knop" id="afmelden" hidden>Afmelden</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero--klein">
+  <div class="hero__in">
+    <div class="hero__text">
+      <h1>Beheer<span class="dot">.</span></h1>
+      <p>Voeg extra afleveringen toe of verwijder ze. Ze verschijnen op de pagina <a href="eigen.html">Extra afleveringen</a> en verdwijnen tien dagen na hun datum.</p>
+    </div>
+  </div>
+</section>
+
+<main class="beheer__main">
+
+  <!-- 1. Aanmelden -->
+  <section class="paneel" id="stap-login" aria-labelledby="t-login">
+    <h2 id="t-login">Aanmelden<span class="dot">.</span></h2>
+    <form id="login-form" class="formulier" novalidate>
+      <label for="login-email">E-mailadres</label>
+      <input id="login-email" name="email" type="email" autocomplete="username" required>
+      <label for="login-pw">Paswoord</label>
+      <input id="login-pw" name="password" type="password" autocomplete="current-password" required>
+      <button type="submit" class="btn btn--rood" id="login-knop">Aanmelden</button>
+      <p class="melding" id="login-melding" role="status"></p>
+    </form>
+  </section>
+
+  <!-- 2. GitHub-sleutel instellen (eenmalig) -->
+  <section class="paneel" id="stap-sleutel" hidden aria-labelledby="t-sleutel">
+    <h2 id="t-sleutel">GitHub-sleutel instellen<span class="dot">.</span></h2>
+    <p>Om afleveringen op de site te zetten heeft deze pagina een GitHub-sleutel (token) nodig die alleen deze repository mag aanpassen. Plak hem hieronder. Hij wordt versleuteld met je paswoord en zo bewaard; het paswoord zelf wordt nergens opgeslagen.</p>
+    <form id="sleutel-form" class="formulier" novalidate>
+      <label for="sleutel">GitHub-token</label>
+      <input id="sleutel" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required>
+      <button type="submit" class="btn btn--rood" id="sleutel-knop">Sleutel bewaren</button>
+      <p class="melding" id="sleutel-melding" role="status"></p>
+    </form>
+  </section>
+
+  <!-- 3. Beheren -->
+  <div id="stap-beheer" hidden>
+    <section class="paneel" aria-labelledby="t-nieuw">
+      <h2 id="t-nieuw">Nieuwe aflevering<span class="dot">.</span></h2>
+      <form id="nieuw-form" class="formulier" novalidate>
+        <label for="n-titel">Titel</label>
+        <input id="n-titel" type="text" maxlength="120" required>
+        <label for="n-omschrijving">Korte omschrijving</label>
+        <textarea id="n-omschrijving" rows="4" maxlength="600"></textarea>
+        <label for="n-datum">Datum</label>
+        <input id="n-datum" type="date" required>
+        <p class="hulp">Vanaf deze datum staat de aflevering online, tot tien dagen later.</p>
+        <label for="n-bestand">Mp3-bestand</label>
+        <input id="n-bestand" type="file" accept=".mp3,audio/mpeg" required>
+        <p class="hulp" id="limiet-hulp">Hoogstens 20 MB en 30 minuten.</p>
+        <button type="submit" class="btn btn--rood" id="nieuw-knop">Uploaden</button>
+        <p class="melding" id="nieuw-melding" role="status"></p>
+      </form>
+    </section>
+
+    <section class="paneel" aria-labelledby="t-lijst">
+      <h2 id="t-lijst">Afleveringen<span class="dot">.</span></h2>
+      <p class="melding" id="lijst-melding" role="status"></p>
+      <ul class="beheerlijst" id="beheerlijst"></ul>
+    </section>
+
+    <section class="paneel" aria-labelledby="t-pw">
+      <h2 id="t-pw">Paswoord wijzigen<span class="dot">.</span></h2>
+      <form id="pw-form" class="formulier" novalidate>
+        <label for="pw-nieuw">Nieuw paswoord (minstens 12 tekens)</label>
+        <input id="pw-nieuw" type="password" autocomplete="new-password" minlength="12" required>
+        <label for="pw-herhaal">Herhaal het nieuwe paswoord</label>
+        <input id="pw-herhaal" type="password" autocomplete="new-password" minlength="12" required>
+        <button type="submit" class="btn btn--rood" id="pw-knop">Paswoord wijzigen</button>
+        <p class="melding" id="pw-melding" role="status"></p>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <p class="foot__name">AI op de Jobmarkt<span class="dot">.</span></p>
+    <p>Beheerpagina voor de extra afleveringen. Het dagelijkse nieuws wordt automatisch gepubliceerd en staat hier los van.</p>
+  </div>
+</footer>
+<script src="assets/eigen-regels.js"></script>
+<script src="assets/beheer.js"></script>
+</body>
+</html>

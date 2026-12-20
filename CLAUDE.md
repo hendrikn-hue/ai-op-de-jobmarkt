@@ -21,6 +21,11 @@ Er is geen build-stap en geen framework. GitHub Pages serveert de bestanden op `
 | `TAAK.md` | De volledige instructies voor de geplande taak die elke werkdag een aflevering maakt en publiceert. |
 | `assets/cover.jpg` | Hoes van 1400×1400 voor de feed en podcastapps. |
 | `.nojekyll` | Zorgt dat GitHub Pages de bestanden ongewijzigd serveert. |
+| `eigen.html` + `assets/eigen.js` | Pagina "Extra afleveringen": de podcasts die Hendrik zelf uploadt. Los van de dagelijkse afleveringen. |
+| `eigen.json`, `eigen/` | Lijst en mp3's van de extra afleveringen. Worden door de beheerpagina geschreven, niet met de hand en niet door de geplande taak. |
+| `beheer.html` + `assets/beheer.js` | Beheerpagina achter een login: extra afleveringen toevoegen en verwijderen, paswoord wijzigen. |
+| `beheer-config.json` | E-mailadres van de login, zout en de met het paswoord versleutelde GitHub-sleutel. Bevat nooit het paswoord zelf. |
+| `assets/eigen-regels.js` | Gedeelde regel: een extra aflevering staat online vanaf haar datum tot tien dagen later. |
 
 Een link naar één aflevering is `https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-18`.
 
@@ -77,6 +82,15 @@ Alleen de feed opnieuw bouwen (bijvoorbeeld na een wijziging in `site.json`): `p
 ## De geplande taak
 
 Een geplande taak maakt elke werkdag de aflevering en zet ze op `main`, volgens `TAAK.md`. Rond 8 uur 's ochtends (Brusselse tijd); van 24 december 2026 tot en met 3 januari 2027 rond 11 uur. Wie de werkwijze wil wijzigen, past `TAAK.md` aan.
+
+## Extra afleveringen en beheerpagina
+
+Los van de dagelijkse podcast kan Hendrik zelf afleveringen toevoegen via `beheer.html`. Die verschijnen op `eigen.html`.
+
+- Er is geen server. Aanmelden gebeurt in de browser: uit het paswoord wordt met PBKDF2 (SHA-256, 600 000 rondes) een AES-GCM-sleutel afgeleid. Die ontsleutelt een controleblok en de GitHub-sleutel uit `beheer-config.json`. Met die GitHub-sleutel (fine-grained token, alleen deze repository, Contents: Read and write) schrijft de pagina via de GitHub API naar `eigen/` en `eigen.json` op `main`.
+- Limieten: mp3, hoogstens 20 MB en 30 minuten.
+- Een aflevering staat online vanaf haar datum en verdwijnt tien dagen later van de pagina. Bij elke aanmelding wist de beheerpagina verlopen afleveringen en hun mp3's ook uit de repository.
+- De geplande taak raakt `eigen/`, `eigen.json` en `beheer-config.json` niet aan, en de beheerpagina raakt de dagelijkse bestanden niet aan.
 
 ## Afspraken
 
