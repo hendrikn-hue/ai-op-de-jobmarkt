@@ -1,0 +1,163 @@
+/*
+  Bron van de opmaak. Na een wijziging hier of aan de klassen in de html- of js-bestanden:
+    npm install        (eenmalig)
+    npm run css        (schrijft assets/site.css)
+  De site zelf laadt alleen assets/site.css; GitHub Pages heeft geen build nodig.
+
+  Ontwerp: rustig "technisch" papier. Gebroken wit, inktzwarte tekst, dunne lijnen,
+  monospace labels en één groen accent.
+*/
+@import "tailwindcss";
+
+@source "../index.html";
+@source "../eigen.html";
+@source "../beheer.html";
+@source "./app.js";
+@source "./eigen.js";
+@source "./beheer.js";
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --color-papier: #F6F6F1;
+  --color-vlak: #EEEEE7;
+  --color-inkt: #111412;
+  --color-grijs: #5C625E;
+  --color-zacht: #8B918C;
+  --color-lijn: #DCDDD4;
+  --color-groen: #1F9D57;
+  --color-groen-donker: #157A42;
+  --color-groen-licht: #E3F3E9;
+  --color-rood: #C8362E;
+
+  /* Gsm-grens: onder 760 px */
+  --breakpoint-md: 47.5rem;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { @apply bg-papier text-inkt font-sans antialiased text-[17px] leading-relaxed max-md:text-base; }
+  [hidden] { display: none !important; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  a { @apply text-inkt underline decoration-lijn underline-offset-4 hover:decoration-groen; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-groen; }
+  ::selection { @apply bg-groen-licht; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+
+/* Knoppen (als utility, zodat andere klassen ze kunnen hergebruiken) */
+@utility btn { @apply inline-flex min-h-12 items-center justify-center gap-2.5 rounded-md px-5 text-[15px] font-medium no-underline transition-colors disabled:opacity-50; }
+@utility btn-donker { @apply btn bg-inkt text-papier hover:bg-groen-donker hover:text-white; }
+@utility btn-rand { @apply btn border border-inkt/80 bg-transparent text-inkt hover:bg-inkt hover:text-papier; }
+
+@layer components {
+  /* Kader: de inhoud staat tussen twee dunne verticale lijnen */
+  .kader { @apply mx-auto max-w-6xl border-x border-lijn; }
+  .rij { @apply border-b border-lijn; }
+
+  /* Kleine monospace labels, bv. "01 / DEZE WEEK" */
+  .kicker { @apply font-mono text-xs uppercase tracking-[0.14em] text-grijs; }
+  .kicker b { @apply font-medium text-groen; }
+
+  /* Rasterpunten als achtergrond */
+  .raster {
+    background-image: radial-gradient(var(--color-lijn) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  /* Bovenbalk */
+  .navlink { @apply inline-flex min-h-11 items-center gap-2 text-[15px] font-medium text-inkt no-underline hover:text-groen-donker; }
+
+  /* Weekrij met vijf tegels */
+  .week { @apply grid grid-cols-5 gap-px border-y border-lijn bg-lijn; }
+  .tile {
+    @apply relative flex min-w-0 flex-col gap-1 bg-papier p-5 text-left transition-colors;
+    @apply max-md:items-center max-md:px-0.5 max-md:py-3 max-md:text-center;
+  }
+  .week--big .tile { @apply min-h-60 max-md:min-h-0; }
+  .week--small .tile { @apply min-h-40 max-md:min-h-0; }
+  .tile:not(:disabled):hover { @apply bg-white; }
+  .tile:not(:disabled)::after { content: ""; @apply absolute top-5 right-5 size-2 rounded-full bg-groen max-md:hidden; }
+  .tile[aria-pressed="true"] { @apply bg-inkt text-papier hover:bg-inkt; }
+  .tile__day { @apply font-mono text-xs uppercase tracking-[0.14em] text-grijs; }
+  .tile[aria-pressed="true"] .tile__day { @apply text-zacht; }
+  .tile__day .kort { @apply hidden max-md:inline; }
+  .tile__day .lang { @apply max-md:hidden; }
+  .tile__num { @apply font-semibold leading-none tracking-tight tabular-nums; }
+  .week--big .tile__num { @apply text-5xl max-md:text-[28px]; }
+  .week--small .tile__num { @apply text-4xl max-md:text-[22px]; }
+  .tile__title { @apply mt-auto pt-4 text-[15px] leading-snug font-medium [overflow-wrap:anywhere] max-md:hidden; }
+  .tile:disabled { @apply bg-vlak/60 text-zacht; }
+  .tile:disabled .tile__day { @apply text-zacht; }
+  .tile:disabled .tile__title { @apply font-mono text-xs uppercase tracking-[0.12em] font-normal; }
+
+  /* Speler */
+  .play { @apply btn-donker min-h-13 px-6 text-base; }
+  .play .icon-pause { @apply hidden; }
+  .play.is-playing .icon-play { @apply hidden; }
+  .play.is-playing .icon-pause { @apply inline; }
+  .speed { @apply btn-rand min-h-13 min-w-16 px-3 font-mono text-sm; }
+
+  .progress { @apply relative h-6; }
+  .progress__dots { @apply pointer-events-none absolute inset-x-0 top-[9px] h-1.5 overflow-hidden rounded-full bg-lijn; }
+  .progress__fill { @apply h-full w-0 bg-groen; }
+  .progress input { @apply absolute inset-0 m-0 h-6 w-full cursor-pointer opacity-0; }
+  .progress input:focus-visible + .progress__dots { @apply outline-2 outline-offset-4 outline-groen; }
+
+  .player__date::first-letter { text-transform: uppercase; }
+
+  /* Verhalen van de aflevering, genummerd 01, 02 … */
+  .stories { @apply m-0 list-none p-0; counter-reset: verhaal; }
+  .stories li { @apply grid grid-cols-[2.5rem_1fr] border-t border-lijn py-3.5 first:border-t-0; counter-increment: verhaal; }
+  .stories li::before { content: counter(verhaal, decimal-leading-zero); @apply row-span-2 pt-0.5 font-mono text-sm text-groen; }
+  .stories .t { @apply leading-snug font-medium; }
+  .stories .src { @apply font-mono text-xs uppercase tracking-[0.1em] text-grijs mt-1; }
+
+  /* Lijst van oudere afleveringen (startpagina en extra afleveringen) */
+  .older { @apply m-0 list-none border-t border-lijn p-0; }
+  .older li { @apply border-b border-lijn; }
+  .older button { @apply flex min-h-14 w-full flex-wrap items-baseline gap-x-8 gap-y-0.5 bg-transparent px-5 py-4 text-left transition-colors hover:bg-white max-md:px-4; }
+  .older button[aria-pressed="true"] { @apply bg-inkt text-papier; }
+  .older .d { @apply min-w-56 font-mono text-xs uppercase tracking-[0.12em] text-grijs max-md:w-full max-md:min-w-0; }
+  .older button[aria-pressed="true"] .d { @apply text-zacht; }
+  .older .t { @apply font-medium; }
+  .older--eigen button { @apply flex-nowrap max-md:flex-wrap; }
+  .older--eigen .tekst { @apply flex min-w-0 flex-col gap-0.5; }
+  .older--eigen .o { @apply line-clamp-2 text-[15px] text-grijs; }
+  .older--eigen button[aria-pressed="true"] .o { @apply text-zacht; }
+
+  /* Beheerpagina */
+  .paneel { @apply border-b border-lijn px-6 py-8 md:px-10 md:py-10; }
+  .paneel h2 { @apply mb-4 text-2xl font-semibold tracking-tight; }
+  .paneel > p { @apply mb-4 text-grijs; }
+  .formulier { @apply flex flex-col items-stretch; }
+  .formulier label { @apply mt-5 mb-1.5 font-mono text-xs uppercase tracking-[0.12em] text-grijs first:mt-0; }
+  .formulier input:is([type="text"], [type="email"], [type="password"], [type="date"]), .formulier textarea {
+    @apply min-h-12 w-full rounded-md border border-lijn bg-white px-3 py-2.5 text-inkt transition-colors focus:border-inkt focus:outline-none;
+  }
+  .formulier textarea { @apply resize-y; }
+  .formulier input[type="file"] { @apply py-2 text-[15px] file:mr-3 file:cursor-pointer file:rounded-md file:border file:border-inkt/80 file:bg-transparent file:px-3 file:py-2 file:font-medium file:text-inkt hover:file:bg-inkt hover:file:text-papier; }
+  .formulier .btn-donker { @apply mt-6 self-start; }
+  .hulp { @apply mt-1.5 text-sm text-grijs; }
+  .melding { @apply mt-3 min-h-6 font-medium text-grijs empty:hidden; }
+  .melding--fout { @apply text-rood; }
+  .melding--ok { @apply text-groen-donker; }
+
+  .beheerlijst { @apply m-0 list-none border-t border-lijn p-0; }
+  .beheerlijst li { @apply flex items-start justify-between gap-4 border-b border-lijn py-4 max-md:flex-col max-md:gap-2.5; }
+  .beheerlijst li.leeg { @apply text-grijs; }
+  .beheerlijst .info { @apply min-w-0; }
+  .beheerlijst p { @apply m-0; }
+  .beheerlijst .kop { @apply flex flex-wrap items-center gap-2.5 font-mono text-xs uppercase tracking-[0.1em] text-grijs; }
+  .beheerlijst .t { @apply mt-1 font-medium [overflow-wrap:anywhere]; }
+  .beheerlijst .o { @apply text-[15px] whitespace-pre-line [overflow-wrap:anywhere]; }
+  .beheerlijst .tot { @apply mt-1 text-sm text-grijs; }
+  .label { @apply rounded border px-2 py-0.5 font-mono text-[11px] font-medium uppercase tracking-[0.1em]; }
+  .label--online { @apply border-groen/40 bg-groen-licht text-groen-donker; }
+  .label--gepland { @apply border-lijn bg-white text-inkt; }
+  .label--verlopen { @apply border-rood/30 bg-rood/5 text-rood; }
+  .knop-wis { @apply btn min-h-11 flex-none border border-rood/60 bg-transparent px-3.5 text-rood hover:bg-rood hover:text-white; }
+  .knop-wis[data-zeker="1"] { @apply bg-rood text-white; }
+}

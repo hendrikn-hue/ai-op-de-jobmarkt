@@ -3,14 +3,28 @@
 Statische website voor de dagelijkse podcast "AI op de Jobmarkt", gehost op GitHub Pages:
 https://hendrikn-hue.github.io/ai-op-de-jobmarkt/
 
-Er is geen build-stap en geen framework. GitHub Pages serveert de bestanden op `main` rechtstreeks.
+Er is geen build-stap voor de site: GitHub Pages serveert de bestanden op `main` rechtstreeks. De opmaak is gemaakt met Tailwind CSS; het resultaat (`assets/site.css`) staat mee in de repository.
+
+### De opmaak wijzigen
+
+Pas de Tailwind-klassen in de html-bestanden aan, of `assets/tailwind.css`, en bouw daarna `assets/site.css` opnieuw:
+
+```sh
+npm install     # eenmalig
+npm run css
+```
+
+Zet `assets/site.css` mee in de commit. Zonder die stap verschijnt een nieuwe klasse niet op de site.
 
 ## Hoe de site werkt
 
 | Bestand | Wat het is |
 |---|---|
-| `index.html` | De enige pagina. Lichtblauwe kop, rood accent en pastelvlakken (Poppins en Nunito Sans): weekrijen met vijf tegels (ma–vr), een speler en de verhalen van de gekozen aflevering. |
-| `assets/style.css` | Opmaak. Onder 760 px breed worden de tegels een compacte rij van vijf (gsm). |
+| `index.html` | De startpagina. Rustige "technische" stijl: gebroken wit, inktzwart, dunne lijnen, monospace labels en één groen accent (Geist en Geist Mono). Weekrijen met vijf tegels (ma–vr), een speler en de verhalen van de gekozen aflevering. |
+| `assets/site.css` | De opmaak die de site laadt, gebouwd met Tailwind CSS uit `assets/tailwind.css`. Niet met de hand aanpassen. Onder 760 px breed worden de tegels een compacte rij van vijf (gsm). |
+| `assets/tailwind.css` | Bron van de opmaak: kleuren en lettertypes (`@theme`) en de klassen die de js-bestanden gebruiken. |
+| `assets/golf.svg` | Pixel-geluidsgolf in de kop van de startpagina. |
+| `package.json` | Alleen voor het opnieuw bouwen van de opmaak; de site zelf heeft geen build nodig. |
 | `assets/app.js` | Leest `episodes.json`, tekent "Deze week", "Vorige week" en "Eerder", en stuurt de speler (afspelen, spoelen, snelheid, bediening op het vergrendelscherm). |
 | `episodes.json` | De lijst van afleveringen die online staan, nieuwste eerst. Wordt door het script geschreven, niet met de hand. |
 | `episodes/JJJJ-MM-DD.mp3` | De verkleinde audio, één bestand per werkdag. |
