@@ -1,6 +1,35 @@
 {
   "episodes": [
     {
+      "date": "2026-12-21",
+      "title": "Grote werkgevers kiezen weer voor het gesprek in persoon",
+      "stories": [
+        {
+          "t": "Google, L'Oréal en McKinsey zetten opnieuw in op gesprekken in persoon",
+          "src": "Bloomberg via Staffing Industry Analysts"
+        },
+        {
+          "t": "Mercor bevestigt een hack en stopt met verkopen aan China",
+          "src": "Staffing Industry Analysts en Job Board Doctor"
+        },
+        {
+          "t": "Amper 3,7 procent van de vacatures meldt hoe AI selecteert",
+          "src": "Workopia"
+        },
+        {
+          "t": "HireFoundry.ai toont hoeveel recruiters hun AI-agents gebruiken",
+          "src": "GlobeNewswire"
+        },
+        {
+          "t": "Jonge werkzoekenden wereldwijd onder druk in jobs met veel AI",
+          "src": "Reuters via Taipei Times"
+        }
+      ],
+      "file": "episodes/2026-12-21.mp3",
+      "duration": 330,
+      "bytes": 1650412
+    },
+    {
       "date": "2026-12-18",
       "title": "SAP neemt het Gentse TechWolf over",
       "stories": [
