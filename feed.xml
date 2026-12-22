@@ -6,7 +6,7 @@
     <atom:link href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</description>
     <language>nl</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:57:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:58:21 +0000</lastBuildDate>
     <itunes:author>Hendrik</itunes:author>
     <itunes:summary>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</itunes:summary>
     <itunes:image href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg"/>
@@ -18,6 +18,22 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>AI remt vooral de aanwerving van starters</title>
+      <description><![CDATA[<p>dinsdag 22 december 2026</p><ul><li>Studies: bedrijven met AI-hulp voor code werven minder starters aan (The New York Times via Business Standard)</li>
+<li>Workable laat AI kandidaten tijdens de hele procedure herbeoordelen (EIN Presswire)</li>
+<li>Vacatures voor Amerikaanse datacenters meer dan verdubbeld in twee jaar (Fortune)</li>
+<li>Thailand denkt aan een AI-agent tegen valse vacatures in het buitenland (The Thaiger)</li>
+<li>IntQues lanceert oefengesprekken met een AI-interviewer (openPR)</li></ul>]]></description>
+      <itunes:summary>Studies: bedrijven met AI-hulp voor code werven minder starters aan (The New York Times via Business Standard) · Workable laat AI kandidaten tijdens de hele procedure herbeoordelen (EIN Presswire) · Vacatures voor Amerikaanse datacenters meer dan verdubbeld in twee jaar (Fortune) · Thailand denkt aan een AI-agent tegen valse vacatures in het buitenland (The Thaiger) · IntQues lanceert oefengesprekken met een AI-interviewer (openPR)</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-22</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-22</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-22.mp3" length="1916193" type="audio/mpeg"/>
+      <itunes:duration>00:06:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Grote werkgevers kiezen weer voor het gesprek in persoon</title>
       <description><![CDATA[<p>maandag 21 december 2026</p><ul><li>Google, L'Oréal en McKinsey zetten opnieuw in op gesprekken in persoon (Bloomberg via Staffing Industry Analysts)</li>

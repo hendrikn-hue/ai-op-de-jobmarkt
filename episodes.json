@@ -1,6 +1,35 @@
 {
   "episodes": [
     {
+      "date": "2026-12-22",
+      "title": "AI remt vooral de aanwerving van starters",
+      "stories": [
+        {
+          "t": "Studies: bedrijven met AI-hulp voor code werven minder starters aan",
+          "src": "The New York Times via Business Standard"
+        },
+        {
+          "t": "Workable laat AI kandidaten tijdens de hele procedure herbeoordelen",
+          "src": "EIN Presswire"
+        },
+        {
+          "t": "Vacatures voor Amerikaanse datacenters meer dan verdubbeld in twee jaar",
+          "src": "Fortune"
+        },
+        {
+          "t": "Thailand denkt aan een AI-agent tegen valse vacatures in het buitenland",
+          "src": "The Thaiger"
+        },
+        {
+          "t": "IntQues lanceert oefengesprekken met een AI-interviewer",
+          "src": "openPR"
+        }
+      ],
+      "file": "episodes/2026-12-22.mp3",
+      "duration": 383,
+      "bytes": 1916193
+    },
+    {
       "date": "2026-12-21",
       "title": "Grote werkgevers kiezen weer voor het gesprek in persoon",
       "stories": [
