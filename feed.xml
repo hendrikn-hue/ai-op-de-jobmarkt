@@ -6,7 +6,7 @@
     <atom:link href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</description>
     <language>nl</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:58:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:57:35 +0000</lastBuildDate>
     <itunes:author>Hendrik</itunes:author>
     <itunes:summary>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</itunes:summary>
     <itunes:image href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg"/>
@@ -18,6 +18,23 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>AI vindt de jobs die op grote jobboards ontbreken</title>
+      <description><![CDATA[<p>woensdag 23 december 2026</p><ul><li>HiringCafe zoekt met AI vacatures op de sites van werkgevers zelf (Fortune)</li>
+<li>41 procent van de Belgische kmo's zoekt door AI andere competenties (Logistiek.be en ZigZagHR)</li>
+<li>Job&amp;Talent: 1 op de 200 kandidaten vraagt een mens bij een AI-gesprek (Staffing Industry Analysts)</li>
+<li>40 procent van de financiële directeurs verwacht hogere rekruteringskosten (Staffing Industry Analysts)</li>
+<li>Albanië lanceert een nationaal jobplatform met AI (inAlbania)</li>
+<li>Trends 2027: werkgevers moeten vindbaar zijn in ChatGPT en Claude (Frankwatching)</li></ul>]]></description>
+      <itunes:summary>HiringCafe zoekt met AI vacatures op de sites van werkgevers zelf (Fortune) · 41 procent van de Belgische kmo's zoekt door AI andere competenties (Logistiek.be en ZigZagHR) · Job&amp;Talent: 1 op de 200 kandidaten vraagt een mens bij een AI-gesprek (Staffing Industry Analysts) · 40 procent van de financiële directeurs verwacht hogere rekruteringskosten (Staffing Industry Analysts) · Albanië lanceert een nationaal jobplatform met AI (inAlbania) · Trends 2027: werkgevers moeten vindbaar zijn in ChatGPT en Claude (Frankwatching)</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-23</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-23</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-23.mp3" length="1988430" type="audio/mpeg"/>
+      <itunes:duration>00:06:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>AI remt vooral de aanwerving van starters</title>
       <description><![CDATA[<p>dinsdag 22 december 2026</p><ul><li>Studies: bedrijven met AI-hulp voor code werven minder starters aan (The New York Times via Business Standard)</li>
