@@ -1,6 +1,35 @@
 {
   "episodes": [
     {
+      "date": "2026-12-24",
+      "title": "Waakhond: AI van de Commissie beslist mee wie afvalt",
+      "stories": [
+        {
+          "t": "EDPS: AI van de Commissie beslist in de praktijk wie op gesprek mag",
+          "src": "PPC Land en AI Insider"
+        },
+        {
+          "t": "iCIMS haalt zijn rekruteringssoftware offline na een beveiligingsincident",
+          "src": "Staffing Industry Analysts"
+        },
+        {
+          "t": "91 procent van de Amerikaanse HR-leiders gebruikt AI in de rekrutering",
+          "src": "Paylocity via WPXI"
+        },
+        {
+          "t": "Goldman Sachs: AI remt de Amerikaanse jobgroei met 5.000 per maand",
+          "src": "4 Corner Resources"
+        },
+        {
+          "t": "EBE laat een AI-assistent dag en nacht chauffeurs aanwerven",
+          "src": "Bulk Transporter"
+        }
+      ],
+      "file": "episodes/2026-12-24.mp3",
+      "duration": 427,
+      "bytes": 2133151
+    },
+    {
       "date": "2026-12-23",
       "title": "AI vindt de jobs die op grote jobboards ontbreken",
       "stories": [

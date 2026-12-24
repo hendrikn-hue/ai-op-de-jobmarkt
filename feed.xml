@@ -6,7 +6,7 @@
     <atom:link href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</description>
     <language>nl</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:57:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:05:29 +0000</lastBuildDate>
     <itunes:author>Hendrik</itunes:author>
     <itunes:summary>Elke werkdag rond half acht: het nieuws over AI op jobsites en in rekrutering, in hoogstens tien minuten. Gemaakt en voorgelezen door AI, met de bron bij elk verhaal.</itunes:summary>
     <itunes:image href="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/assets/cover.jpg"/>
@@ -18,6 +18,22 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Waakhond: AI van de Commissie beslist mee wie afvalt</title>
+      <description><![CDATA[<p>donderdag 24 december 2026</p><ul><li>EDPS: AI van de Commissie beslist in de praktijk wie op gesprek mag (PPC Land en AI Insider)</li>
+<li>iCIMS haalt zijn rekruteringssoftware offline na een beveiligingsincident (Staffing Industry Analysts)</li>
+<li>91 procent van de Amerikaanse HR-leiders gebruikt AI in de rekrutering (Paylocity via WPXI)</li>
+<li>Goldman Sachs: AI remt de Amerikaanse jobgroei met 5.000 per maand (4 Corner Resources)</li>
+<li>EBE laat een AI-assistent dag en nacht chauffeurs aanwerven (Bulk Transporter)</li></ul>]]></description>
+      <itunes:summary>EDPS: AI van de Commissie beslist in de praktijk wie op gesprek mag (PPC Land en AI Insider) · iCIMS haalt zijn rekruteringssoftware offline na een beveiligingsincident (Staffing Industry Analysts) · 91 procent van de Amerikaanse HR-leiders gebruikt AI in de rekrutering (Paylocity via WPXI) · Goldman Sachs: AI remt de Amerikaanse jobgroei met 5.000 per maand (4 Corner Resources) · EBE laat een AI-assistent dag en nacht chauffeurs aanwerven (Bulk Transporter)</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +0000</pubDate>
+      <guid isPermaLink="false">ai-op-de-jobmarkt-2026-12-24</guid>
+      <link>https://hendrikn-hue.github.io/ai-op-de-jobmarkt/#2026-12-24</link>
+      <enclosure url="https://hendrikn-hue.github.io/ai-op-de-jobmarkt/episodes/2026-12-24.mp3" length="2133151" type="audio/mpeg"/>
+      <itunes:duration>00:07:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>AI vindt de jobs die op grote jobboards ontbreken</title>
       <description><![CDATA[<p>woensdag 23 december 2026</p><ul><li>HiringCafe zoekt met AI vacatures op de sites van werkgevers zelf (Fortune)</li>
