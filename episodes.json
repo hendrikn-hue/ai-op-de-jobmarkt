@@ -1,6 +1,35 @@
 {
   "episodes": [
     {
+      "date": "2026-12-25",
+      "title": "Bijna 300 sollicitaties per aanwerving door AI-spiraal",
+      "stories": [
+        {
+          "t": "Doemspiraal: bijna 300 sollicitaties per aanwerving, drie keer zoveel als in 2021",
+          "src": "Axios"
+        },
+        {
+          "t": "Opinie: zeg in de vacature zelf waar AI meekijkt",
+          "src": "Fortune"
+        },
+        {
+          "t": "Tasukan mailt met AI rechtstreeks naar wie aanwerft",
+          "src": "PTI via The Wire"
+        },
+        {
+          "t": "Nieuwe vraag in het jobgesprek: welke AI-fout heb je ontdekt?",
+          "src": "CNBC"
+        },
+        {
+          "t": "Vervolg iCIMS: ruim 2.600 carrièresites nog offline",
+          "src": "CyberSIXT en RoleWeek"
+        }
+      ],
+      "file": "episodes/2026-12-25.mp3",
+      "duration": 390,
+      "bytes": 1950949
+    },
+    {
       "date": "2026-12-24",
       "title": "Waakhond: AI van de Commissie beslist mee wie afvalt",
       "stories": [
