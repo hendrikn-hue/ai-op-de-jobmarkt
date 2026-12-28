@@ -1,6 +1,35 @@
 {
   "episodes": [
     {
+      "date": "2026-12-28",
+      "title": "Ook rekruteringsplatform Gem gaat offline na een incident",
+      "stories": [
+        {
+          "t": "Gem haalt zijn rekruteringsplatform offline na een beveiligingsincident",
+          "src": "DysruptionHub en CyberSIXT"
+        },
+        {
+          "t": "Britse artsen: AI maakt van aanwerving in ziekenhuizen een loterij",
+          "src": "The Star en BMJ Group"
+        },
+        {
+          "t": "Californië geeft sollicitanten vanaf 1 januari rechten tegenover AI",
+          "src": "AI Stock Wire"
+        },
+        {
+          "t": "Duitsland: 18 procent minder startersvacatures en meer spookvacatures",
+          "src": "IT Boltwise"
+        },
+        {
+          "t": "India: AI treft vooral starters, terwijl de aanwerving blijft groeien",
+          "src": "PTI via Business Standard"
+        }
+      ],
+      "file": "episodes/2026-12-28.mp3",
+      "duration": 392,
+      "bytes": 1960487
+    },
+    {
       "date": "2026-12-25",
       "title": "Bijna 300 sollicitaties per aanwerving door AI-spiraal",
       "stories": [
