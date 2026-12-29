@@ -1,6 +1,35 @@
 {
   "episodes": [
     {
+      "date": "2026-12-29",
+      "title": "iCIMS bevestigt inbraak en schrapt datum voor heropstart",
+      "stories": [
+        {
+          "t": "iCIMS bevestigt een inbraak en blijft langer offline, Gem werkt weer",
+          "src": "CyberSIXT en Gem"
+        },
+        {
+          "t": "Zeventien nieuwe rekruteringsstartups, waarvan vijf uit België",
+          "src": "Recruitmenttech.nl"
+        },
+        {
+          "t": "AI-gesprekken: kandidaten waarderen de snelheid, maar missen uitleg",
+          "src": "Recruitmenttech.nl"
+        },
+        {
+          "t": "58 procent van de Amerikaanse managers laat AI cv's screenen",
+          "src": "Inc. via The Star"
+        },
+        {
+          "t": "India: rekruteringsbureaus krijgen 20 tot 30 procent minder IT-opdrachten",
+          "src": "NewsBytes"
+        }
+      ],
+      "file": "episodes/2026-12-29.mp3",
+      "duration": 423,
+      "bytes": 2116045
+    },
+    {
       "date": "2026-12-28",
       "title": "Ook rekruteringsplatform Gem gaat offline na een incident",
       "stories": [
