@@ -1,6 +1,31 @@
 {
   "episodes": [
     {
+      "date": "2026-12-30",
+      "title": "iCIMS mikt op een heropstart vanaf volgende week",
+      "stories": [
+        {
+          "t": "iCIMS verwacht de eerste klanten midden volgende week terug online",
+          "src": "Nursingjobs.now"
+        },
+        {
+          "t": "Britse jobsite Reed: startersjobs dalen van 180.000 naar 40.000 in vier jaar",
+          "src": "Bloomberg via The Irish Times"
+        },
+        {
+          "t": "Hirevue: een signaal van AI-fraude is nog geen bewijs",
+          "src": "RecruitingDaily"
+        },
+        {
+          "t": "Jaaroverzicht: vacatures geschreven met AI leiden minder vaak tot aanwerving",
+          "src": "Recruitmenttech.nl"
+        }
+      ],
+      "file": "episodes/2026-12-30.mp3",
+      "duration": 423,
+      "bytes": 2116559
+    },
+    {
       "date": "2026-12-29",
       "title": "iCIMS bevestigt inbraak en schrapt datum voor heropstart",
       "stories": [
