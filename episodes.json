@@ -1,6 +1,35 @@
 {
   "episodes": [
     {
+      "date": "2026-12-31",
+      "title": "Vermoedelijke Noord-Koreaan leidde mee een Japans IT-bedrijf",
+      "stories": [
+        {
+          "t": "Japan: vermoedelijke Noord-Koreaanse IT'ers werken met AI-gezichten en AI-cv's",
+          "src": "Nikkei via Korea Daily en Korea JoongAng Daily"
+        },
+        {
+          "t": "Frankrijk: minder bedrijven werven kaderleden aan via een tussenpersoon",
+          "src": "RH Mag"
+        },
+        {
+          "t": "India: vraag naar AI-profielen stijgt, amper 4 procent voor starters",
+          "src": "PTI via Business Standard en Asanify"
+        },
+        {
+          "t": "Amerikaans Congres: geen ontslaggolf door AI, wel zwakke aanwerving",
+          "src": "Legis1"
+        },
+        {
+          "t": "Vervolg iCIMS: bevestiging van veilige systemen verwacht tegen 1 januari",
+          "src": "JBizNews"
+        }
+      ],
+      "file": "episodes/2026-12-31.mp3",
+      "duration": 353,
+      "bytes": 1765747
+    },
+    {
       "date": "2026-12-30",
       "title": "iCIMS mikt op een heropstart vanaf volgende week",
       "stories": [
