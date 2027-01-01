@@ -1,6 +1,31 @@
 {
   "episodes": [
     {
+      "date": "2027-01-01",
+      "title": "AI-wet van Colorado start vandaag, rechtszaak is van de baan",
+      "stories": [
+        {
+          "t": "Colorado: sollicitanten krijgen uitleg over AI, xAI trekt zijn klacht in",
+          "src": "Rocky Mountain Voice en JobSync"
+        },
+        {
+          "t": "Een op de drie nieuwe AI-producten voor rekrutering is een agent",
+          "src": "Newsprint"
+        },
+        {
+          "t": "Vooruitblik 2027: agents zoeken kandidaten, video wint terrein op het cv",
+          "src": "Erin McGoff"
+        },
+        {
+          "t": "Vervolg iCIMS: externe bevestiging uiterlijk vandaag verwacht",
+          "src": "Migratex en HR Dive"
+        }
+      ],
+      "file": "episodes/2027-01-01.mp3",
+      "duration": 305,
+      "bytes": 1525551
+    },
+    {
       "date": "2026-12-31",
       "title": "Vermoedelijke Noord-Koreaan leidde mee een Japans IT-bedrijf",
       "stories": [
